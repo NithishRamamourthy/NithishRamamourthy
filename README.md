@@ -1,7 +1,5 @@
 <p><img src="assets/hero.svg" width="100%" alt="Nithish. Windows apps in Rust. Security tools in Python."></p>
 
-I'm in Sydney. I make desktop and phone apps I want to use myself, and tools that help people check security alerts.
-
 <p align="center">
 <a href="https://github.com/NithishRamamourthy/Soundstage"><img src="assets/soundstage.svg" width="49%" alt="Soundstage: spatial audio for Windows"></a>
 <a href="https://github.com/NithishRamamourthy/ai-soc-investigation-agent"><img src="assets/soc-agent.svg" width="49%" alt="AI SOC agent: alert triage, human approved"></a>
